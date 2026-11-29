@@ -789,7 +789,8 @@ h1, h2, .btn-action{
   .timeline-wrapper,
   .hero,
     header, 
-    footer{
+    footer,
+  .nav-enla{
         width: 100vw !important; /* Ocupa exactamente el ancho de la pantalla del celular */
         max-width: 100% !important;
         box-sizing: border-box !important;
