@@ -788,9 +788,16 @@ h1, h2, .btn-action{
   .barra-principal,
   .timeline-wrapper,
   .hero,
-  footer{
-    flex-direction: column;
-    align-items: stretch;
+    header, 
+    footer{
+        width: 100vw !important; /* Ocupa exactamente el ancho de la pantalla del celular */
+        max-width: 100% !important;
+        box-sizing: border-box !important;
+        position: relative !important; /* Desactiva el sticky problemático en pantallas chicas */
+        left: 0 !important;
+        right: 0 !important;
+    }
+
   }
 
   .bloque-foto {
