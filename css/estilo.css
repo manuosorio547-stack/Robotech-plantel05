@@ -646,151 +646,46 @@ h1, h2, .btn-action{
     }
 
     /* Adaptación a pantallas pequeñas */
-    @media (max-width: 768px) {
-      .linea-vertical {
-        display: none;
-      }
-      .footer-contenido {
-        flex-direction: column;
-        text-align: center;
-      }
-    }
 
-    /* Contenedor general con botones a los lados */
-.timeline-wrapper {
-  position: relative;
-  display: flex;
-  align-items: center;
-  margin: 3em 2em;
-  gap: 15px;
-}
-
-/* Fila deslizable de cards */
-.cards {
-  display: flex;
-  flex-direction: row;
-  gap: 24px;
-  overflow-x: auto;           /* Permite moverse hacia los lados */
-  scroll-behavior: smooth;    /* Movimiento suave al dar clic en botones */
-  scroll-snap-type: x mandatory; /* Alinea cada tarjeta al detenerse */
-  padding: 15px 5px;
-  width: 100%;
-}
-
-/* Ocultar la barra gris de scroll para que se vea limpio */
-.cards::-webkit-scrollbar {
-  display: none;
-}
-.cards {
-  -ms-overflow-style: none;
-  scrollbar-width: none;
-}
-
-/* Cada tarjeta mantiene su ancho fijo de 320px y no se aplasta */
-.cards .card {
-  flex: 0 0 320px;            /* Ancho fijo: no crece ni se encoge */
-  scroll-snap-align: start;
-  border-radius: 16px;
-  overflow: hidden;
-  background-color: #E8E1D7;  /* Combina con tu paleta */
-  border: 1px solid #D5CBC0;
-}
-
-.cards .card-img-top {
-  height: 180px;
-  object-fit: cover;
-}
-
-/* Estilo de los botones de avanzar y regresar */
-.btn-carrusel {
-  background-color: #5A5148;
-  color: #F3EFEA;
-  border: none;
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  font-size: 1.2rem;
-  cursor: pointer;
-  flex-shrink: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: background 0.3s, transform 0.2s;
-}
-
-.btn-carrusel:hover {
-  background-color: #423B34;
-  transform: scale(1.08);
-}
-
-.fa{
-  margin: 1em 1em;
-  padding: 1em;
-  display: flex;
-}
-
-.cont-bene{
-  background-color: #6E645B;
-  border-radius: 16px;
-  padding: 0%;
-  max-width: 100%;
-  color: aliceblue;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
-  display: flex;
-}
-
-.text-bene{
-  margin: 1em 1.5em;
-  font-family: 'Roboto', sans-serif;
-  flex-direction: column;
-  justify-content: space-between;
-  flex: 1;
-}
-
-.bloque-foto {
-  display: flex;
-  flex-direction: column; /* Foto arriba, pie de foto abajo */
-  align-items: center;
-  max-width: 320px;
-  margin: 0;
-  padding: 1em;
-  flex: 0 0 440px;
-  margin: 0;
-}
-
-.foto-futuro {
-  width: 100%;
-  height: auto;
-  object-fit: cover;     /* Evita que la imagen se aplaste o estire */
-  border-radius: 12px;
-}
-
-.pie-foto {
-  margin-top: 8px;
-  font-size: 0.85rem;
-  line-height: 1.4;
-  text-align: center;
-  color: #F3EFEA;
-  font-family: italic;
-}
-
+/* Adaptación responsiva limpia solo para pantallas de teléfono (<= 768px) */
 @media (max-width: 768px) {
-  .cont-bene,
-  .barra-principal,
-  .timeline-wrapper,
-  .hero {
+  header {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 12px;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    width: 100%;
+  }
+
+  nav a {
+    white-space: nowrap;
+  }
+
+  .cont-bene {
     flex-direction: column;
     align-items: stretch;
+    gap: 16px;
   }
 
   .bloque-foto {
-    flex: 1 1 100%;
     max-width: 100%;
+    width: 100%;
   }
 
-  .foto-futuro {
-    height: 210px;
+  .footer-contenido {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .linea-vertical {
+    display: none;
   }
 }
+   
