@@ -793,145 +793,100 @@ h1, h2, .btn-action{
     max-width: 100%;
   }
 
+  .linea-vertical {
+    display: none !important;
+  }
+}
+
 /* =========================================================
-   SOLO DISPOSITIVOS PEQUEÑOS (NO ALTERA TU DISEÑO DE LAPTOP)
+   ADAPTACIÓN RESPONSIVA SOLO PARA PANTALLAS CHICAS (<= 768px)
+   No altera tus estilos normales de laptop ni banners de futuro
    ========================================================= */
 @media (max-width: 768px) {
-  *, *::before, *::after {
-    box-sizing: border-box;
-  }
-
-  html, body {
+  html,
+  body {
     max-width: 100%;
     overflow-x: hidden;
   }
 
-  img {
-    max-width: 100%;
-    height: auto;
-  }
-
-  /* 1. Barra de navegación y buscador */
+  /* Barra de navegación: se acomoda sin cortar enlaces ni empujar a los lados */
   header {
-    width: 100% !important;
-    padding: 14px 12px !important;
-    margin: 0 !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    justify-content: center !important;
-    gap: 10px !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 12px;
   }
 
   nav {
-    width: 100% !important;
-    display: flex !important;
-    flex-wrap: wrap !important;
-    justify-content: center !important;
-    gap: 6px !important;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    width: 100%;
   }
 
   nav a {
-    padding: 6px 12px !important;
-    font-size: 0.88rem !important;
+    white-space: nowrap;
   }
 
   .buscador {
-    width: 100% !important;
-    max-width: 320px !important;
-    margin: 0 !important;
+    width: 100%;
+    max-width: 300px;
   }
 
-  /* 2. Contenedor principal y títulos */
-  main {
-    width: 100% !important;
-    padding: 0 14px !important;
-    margin: 0 auto !important;
-  }
-
-  h1 {
-    font-size: 1.9rem !important;
-    line-height: 1.15 !important;
-  }
-
-  h2 {
-    font-size: 1.5rem !important;
-    line-height: 1.2 !important;
-  }
-
-  /* 3. Bloques de Futuro, Avances y banners en celular */
+  /* Bloques de contenido, texto + foto y pie de foto en pantallas chicas */
   .hero,
   .cont-bene,
-  .fa,
-  .banner-futuro,
-  .banner-tendencias {
-    width: 100% !important;
-    max-width: 100% !important;
-    flex-direction: column !important;
-    align-items: stretch !important;
-    margin-left: 0 !important;
-    margin-right: 0 !important;
-    padding: 16px 14px !important;
-    gap: 16px !important;
+  .fa {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
   }
 
   .text-bene,
   .bloque-foto {
-    width: 100% !important;
-    max-width: 100% !important;
-    flex: 1 1 100% !important;
-    margin: 0 !important;
+    width: 100%;
+    max-width: 100%;
+    flex: 1 1 100%;
+    margin: 0;
   }
 
-  .foto-futuro {
-    width: 100% !important;
-    height: 210px !important;
-    object-fit: cover !important;
+  .foto-futuro,
+  .img-hito,
+  .hero-imagen {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
   }
 
-  /* 4. Cuadrículas / tarjetas / bento */
-  .grid-avances,
-  .bento-grid,
-  .lista-tendencias {
-    grid-template-columns: 1fr !important;
-    gap: 14px !important;
-    margin-left: 0 !important;
-    margin-right: 0 !important;
-  }
-
-  .bento-alta,
-  .bento-ancha {
-    grid-column: auto !important;
-    grid-row: auto !important;
-  }
-
-  /* 5. Carrusel de línea del tiempo */
+  /* Carrusel de línea del tiempo sin que empuje el ancho de la pantalla */
   .timeline-wrapper {
-    width: 100% !important;
-    margin: 20px 0 !important;
-    padding: 0 !important;
-    gap: 8px !important;
+    width: 100%;
+    max-width: 100%;
+    gap: 8px;
+  }
+
+  .cards {
+    min-width: 0;
   }
 
   .cards .card {
-    flex: 0 0 82vw !important;
-    max-width: 300px !important;
-    margin: 0 !important;
+    flex: 0 0 82vw;
+    max-width: 300px;
   }
 
-  /* 6. Pie de página */
-  footer {
-    width: 100% !important;
-    padding: 22px 14px !important;
-  }
-
+  /* Pie de página acomodado en vertical */
   .footer-contenido {
-    flex-direction: column !important;
-    align-items: center !important;
-    text-align: center !important;
-    gap: 12px !important;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
   }
 
   .linea-vertical {
-    display: none !important;
+    display: none;
   }
 }
